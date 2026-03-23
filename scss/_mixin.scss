@@ -1,0 +1,18 @@
+@use "variable" as *;
+
+// is-btn が true のときは、$bg と $text を入れ替える
+@mixin hover-effect($is-btn: false, $bg: null, $text: null) {
+  @if $is-btn == true {
+    transition: background-color .3s, color .3s;
+
+    &:hover {
+      background-color: $text; // 文字色を背景に
+      color: $bg;              // 背景色を文字色に
+    }
+  } @else {
+    transition: opacity .3s;
+    &:hover {
+      opacity: .6;
+    }
+  }
+}

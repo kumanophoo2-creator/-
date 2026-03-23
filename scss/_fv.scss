@@ -1,0 +1,43 @@
+@use "variable" as *;
+@use "mixin" as *;
+
+.fv {
+  height: calc(100vh - 9rem);
+  margin-top: 9rem;
+  background: url(../img/fv_image.jpg) no-repeat center/cover;
+  &__inner {
+    font-family: $f-head;
+    padding-top: 8rem;
+    padding-left: 20rem;
+  }
+  &__catch {
+    font-size: 5rem;
+    line-height: 1.5;
+    font-weight: $weight-medium;
+    letter-spacing: 0.05em;
+  }
+  &__lg {
+    font-size: 7rem;
+  }
+  &__subcopy {
+    font-size: 2.6rem;
+    font-weight: $weight-medium;
+    margin-top: 3rem;
+    color: #8A8176;
+    letter-spacing: 0.18em;
+  }
+
+  &__cta {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 2rem;
+  }
+  &__cta-link {
+    display: block;
+  }
+  &__cta-img {
+    width: 500px;
+    height: auto;
+    border-radius: 1.5rem 0 0 1.5rem;
+  }
+}

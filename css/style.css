@@ -1,0 +1,140 @@
+@charset "UTF-8";
+/* 意味ベースの色トークン */
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Noto Sans JP", sans-serif;
+  color: #6D5431;
+  background-color: #F4F0EC;
+  letter-spacing: 0.03em;
+}
+
+a:not(.is-btn) {
+  transition: opacity 0.3s;
+}
+a:not(.is-btn):hover {
+  opacity: 0.6;
+}
+
+.header {
+  height: 9rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+.header__inner {
+  width: 89.5833333333vw;
+  height: 100%;
+  margin-inline: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header__logo {
+  height: 35px;
+  width: auto;
+}
+.header__list {
+  display: flex;
+  align-items: center;
+  gap: 3.984063745vw;
+  font-size: 1.4rem;
+}
+.header__nav-link {
+  position: relative;
+  display: inline-block;
+}
+.header__nav-link::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background-color: #6D5431;
+  transform: translateX(-50%) scaleX(0);
+  transform-origin: center;
+  transition: transform 0.3s ease;
+}
+.header__nav-link:hover::after {
+  transform: translateX(-50%) scaleX(1);
+}
+.header__item:last-child {
+  width: 170px;
+  height: 60px;
+}
+.header__cta {
+  background-color: #C7A06E;
+  border-radius: 1.5rem;
+  color: #FFFFFF;
+  border: 1px solid #C7A06E;
+  transition: background-color 0.3s, color 0.3s;
+}
+.header__cta:hover {
+  background-color: #FFFFFF;
+  color: #C7A06E;
+}
+.header__cta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  width: 100%;
+  height: 100%;
+}
+.header__cta-sub {
+  font-size: 1.2rem;
+}
+.header__cta-main {
+  display: block;
+  letter-spacing: 0.08em;
+}
+.header__icon {
+  width: 20px;
+  vertical-align: middle;
+}
+
+.fv {
+  height: calc(100vh - 9rem);
+  margin-top: 9rem;
+  background: url(../img/fv_image.jpg) no-repeat center/cover;
+}
+.fv__inner {
+  font-family: "Noto Serif JP", serif;
+  padding-top: 8rem;
+  padding-left: 20rem;
+}
+.fv__catch {
+  font-size: 5rem;
+  line-height: 1.5;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+}
+.fv__lg {
+  font-size: 7rem;
+}
+.fv__subcopy {
+  font-size: 2.6rem;
+  font-weight: 500;
+  margin-top: 3rem;
+  color: #8A8176;
+  letter-spacing: 0.18em;
+}
+.fv__cta {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 2rem;
+}
+.fv__cta-link {
+  display: block;
+}
+.fv__cta-img {
+  width: 500px;
+  height: auto;
+  border-radius: 1.5rem 0 0 1.5rem;
+}/*# sourceMappingURL=style.css.map */
